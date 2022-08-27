@@ -2,8 +2,8 @@ Welcome to the .concat wiki!
 
 [.concat]() 
 
-+ [MVP List](https://github.com/deborahwei/pinteresting/wiki/MVP-list) 
-+ [Database Schema](https://github.com/deborahwei/pinteresting/wiki/Database-Schema)
-+ [Backend Routes](https://github.com/deborahwei/pinteresting/wiki/Backend-Routes)
-+ [Frontend Routes](https://github.com/deborahwei/pinteresting/wiki/Frontend-Routes-and-Components)
-+ [Sample State](https://github.com/deborahwei/pinteresting/wiki/Sample-State)
++ [Background and Overview](https://github.com/jzhou45/.concat/wiki/Background-and-Overview) 
++ [Functionality and MVP](https://github.com/jzhou45/.concat/wiki/Functionality-and-MVP)
++ [Technologies and Technical Challenges](https://github.com/jzhou45/.concat/wiki/Technologies-and-Technical-Challenges)
++ [Group Members and Work Breakdown](https://github.com/jzhou45/.concat/wiki/Group-Members-and-Work-Breakdown)
+
