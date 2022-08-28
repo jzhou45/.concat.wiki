@@ -1,7 +1,7 @@
 ## Group members 
 
 |   **Name**  | **Role** |
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- |
 |      `Deborah Wei`       |     Frontend   |
 | `Jonathan Zhou`  | Frontend | 
 | `Victor Hoang`  | Backend |
