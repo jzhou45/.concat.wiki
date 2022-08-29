@@ -16,7 +16,7 @@
 * Jonathan: Routes, nav bar logged out, user auth modals
 
 *Backend* 
-* Victor: Go to a wedding and not do anything
+* Victor: User auth backend
 * Alex: User auth backend 
 
 ### Monday (August 29) 
