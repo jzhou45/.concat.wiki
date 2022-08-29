@@ -1,4 +1,4 @@
-##Technologies and Technical Challenges
+## Technologies and Technical Challenges
 
 **Frontend:** React, Redux
 - React will be utilize to render components onto the webpage. It will handle navigation between, different pages and components.
