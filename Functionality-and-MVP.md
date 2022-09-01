@@ -21,8 +21,6 @@
   * Users can create their own problems
 5. Websocket
   * Users will be able to text with other users in the same room
-  * Users will be able to voice chat with other users in the same room
-  * Users will be able to video chat with other users in the same room
 6. Progress Tracker
   * Users will have a progress tracker
   * Progress tracker will update as user completes problems
