@@ -17,10 +17,10 @@
   * Problems can be checked for completion
   * Problems can be unchecked
   * Each problem will contain a code editor
-  * Users can work on same code editor together
   * Users can create their own problems
 5. Websocket
   * Users will be able to text with other users in the same room
+  * Users can work on same code editor together
 6. Progress Tracker
   * Users will have a progress tracker
   * Progress tracker will update as user completes problems
