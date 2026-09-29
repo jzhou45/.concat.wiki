@@ -1,16 +1,24 @@
 ## Technologies and Technical Challenges
 
-**Frontend:** React, Redux
-- React will be utilize to render components onto the webpage. It will handle navigation between, different pages and components.
-- Redux will instantiate and keep localState to store information to be use by the application.
+**Frontend:** React, Redux, React Router, Monaco Editor, Socket.io client, Axios
+- React renders the pages and components, and React Router handles navigation between them.
+- Redux stores the app's data, such as the current user, rooms, problems, and saved code.
+- Monaco Editor, the editor behind VS Code, is the code editor for every problem.
+- Axios sends requests from the browser to the backend API.
 
-**Backend:** MongoDB, Express.js, Axios, Monaco Editor, and [Socket.io](http://socket.io/)
-- MongoDb will host our database online to be used by our application.
-- Express.js and Axios will aid by providing middleware so we can utilize our backend to make HTTP request and api calls to retrieve necessary data.
-- Monaco Editor will be our sole text and code editor environment for our application. Monaco Editor will provide Users the option to view and edit code with other users.
-- [Socket.io](http://socket.io/) will provide the utility needed for live communication between users.
+**Backend:** Node.js, Express, MongoDB with Mongoose, Socket.io
+- Express provides the REST API for users, rooms, problems, and documents (saved code), and serves the React app in production.
+- MongoDB stores the app's data, and Mongoose defines the models.
+- [Socket.io](https://socket.io/) relays chat messages and code edits between users in real time.
+
+**Authentication:** Passport with JSON Web Tokens, and bcrypt for hashing passwords.
 
 **Technical Challenges:**
-- Ensure Monaco Editor is functional and easily edited by multiple users at once.
-- Ensure Socket.io is functional to provide real-time chats with audio and video streaming. 
 
+These were the challenges identified at the start of the project:
+- Ensure Monaco Editor is functional and easily edited by multiple users at once.
+- Ensure Socket.io is functional to provide real-time chats with audio and video streaming.
+
+How they turned out:
+- **Shared editor:** shipped. Edits are sent to everyone in the room through Socket.io, and the code saves automatically two seconds after an edit, showing who made the last change.
+- **Real-time chat:** text chat shipped, with join and leave messages and saved history. Audio and video streaming were not built.
